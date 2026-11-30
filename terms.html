@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service — Video Slicer</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+        :root {
+            --bg: #09090b;
+            --surface: rgba(24, 24, 27, 0.7);
+            --border: rgba(255, 255, 255, 0.08);
+            --text-main: #f4f4f5;
+            --text-muted: #a1a1aa;
+            --accent: #ff2a55;
+            --accent-glow: rgba(255, 42, 85, 0.15);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(255, 42, 85, 0.08), transparent 25%),
+                radial-gradient(circle at 85% 30%, rgba(42, 100, 255, 0.08), transparent 25%);
+            color: var(--text-main);
+            line-height: 1.7;
+            margin: 0;
+            padding: 60px 20px;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .container {
+            max-width: 750px;
+            width: 100%;
+            background: var(--surface);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            padding: 50px;
+            border-radius: 24px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.1);
+            border: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+        }
+
+        h1 {
+            font-size: 36px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin: 0 0 10px 0;
+            background: linear-gradient(to right, #fff, #a1a1aa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .date {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            display: inline-block;
+            padding: 6px 12px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 20px;
+            border: 1px solid var(--border);
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 40px;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        h2::before {
+            content: '';
+            display: block;
+            width: 8px;
+            height: 24px;
+            background: var(--accent);
+            border-radius: 4px;
+            box-shadow: 0 0 12px var(--accent-glow);
+        }
+
+        p, li {
+            font-size: 16px;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+        }
+
+        strong {
+            color: #fff;
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+
+        a:hover {
+            color: #ff5c7c;
+            text-shadow: 0 0 10px var(--accent-glow);
+        }
+
+        .contact-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 12px 24px;
+            background: rgba(255, 42, 85, 0.1);
+            border: 1px solid rgba(255, 42, 85, 0.3);
+            border-radius: 8px;
+            color: var(--accent);
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+        .contact-btn:hover {
+            background: rgba(255, 42, 85, 0.2);
+            border-color: var(--accent);
+            text-decoration: none;
+        }
+
+        .footer {
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            font-size: 14px;
+            color: var(--text-muted);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .badge {
+            background: rgba(255, 42, 85, 0.1);
+            color: var(--accent);
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 12px;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Terms of Service</h1>
+        <div class="date">Last updated: November 30, 2026</div>
+        
+        <p>By using the <strong>Video Slicer</strong> application ("the App"), you agree to these terms.</p>
+        
+        <h2>1. Description of Service</h2>
+        <p>The App is an open-source, local desktop tool that helps users create short-form video clips from their own media and optionally publish them to social media platforms via official APIs.</p>
+        
+        <h2>2. User Responsibilities</h2>
+        <p>You are solely responsible for the content you create and publish using this tool. You agree not to use the App to upload any material that is illegal, offensive, or violates the community guidelines of the destination platform.</p>
+        
+        <h2>3. Disclaimer of Warranty</h2>
+        <p>This application is provided <strong>"as is"</strong>, without warranty of any kind. As stated in the MIT License, the developer is not responsible for any account bans, lost data, or other damages resulting from the use of this software.</p>
+        
+        <h2>4. Contact</h2>
+        <p>If you have any questions, please reach out:</p>
+        <a href="mailto:jakerobens29@gmail.com" class="contact-btn">jakerobens29@gmail.com</a>
+
+        <div class="footer">
+            <span>© 2026 Video Slicer</span>
+            <span class="badge">MIT License</span>
+        </div>
+    </div>
+</body>
+</html>
